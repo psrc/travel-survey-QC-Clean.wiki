@@ -1,0 +1,11 @@
+Welcome to the travel-survey-QC-Clean wiki!
+
+Process guides to:
+1. compare our prior schema with a proposed schema from the consultant (i.e. verifying fieldnames and codes)
+1. import survey data into `hhts_cleaning.HHSurvey` with appropriate datatypes
+1. review and remove invalid households and corresponding persons, days, trips and vehicles
+1. run our automated trip table data cleaning procedures (a.k.a. "Rulesy")
+1. set up the manual data cleaning interface (a.k.a. "Fixie")
+1. run data finalization procedures after manual data cleaning has ended
+
+
